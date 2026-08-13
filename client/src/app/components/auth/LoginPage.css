@@ -1,0 +1,141 @@
+/* SprintIQ Login Page Style Sheet - Premium White Theme */
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8fafc;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8fafc;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 25px -4px rgba(18, 30, 52, 0.04), 0 4px 12px -2px rgba(18, 30, 52, 0.02);
+  padding: 2.5rem;
+  box-sizing: border-box;
+  animation: logSlideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.login-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  color: #3b82f6;
+  font-size: 32px;
+}
+
+.login-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.03em;
+}
+
+.login-subtitle {
+  text-align: center;
+  font-size: 13.5px;
+  color: #64748b;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  font-size: 0.95rem;
+  color: #0f172a;
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+.login-form button {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.login-form button:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.3);
+}
+
+.login-footer {
+  text-align: center;
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 1.5rem;
+  font-weight: 500;
+}
+
+.login-footer span {
+  color: #3b82f6;
+  cursor: pointer;
+  font-weight: 700;
+  transition: color 0.15s;
+}
+
+.login-footer span:hover {
+  color: #1d4ed8;
+}
+
+.text-error {
+  color: #dc2626;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: -0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.text-success {
+  color: #16a34a;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+@keyframes logSlideUp {
+  from {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

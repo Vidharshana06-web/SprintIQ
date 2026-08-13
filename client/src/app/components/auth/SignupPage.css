@@ -1,0 +1,142 @@
+/* SprintIQ Signup Page Style Sheet - Premium White Theme */
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8fafc;
+}
+
+.signup-page {
+  min-height: 100vh;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8fafc;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.signup-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  padding: 2.5rem;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 10px 25px -4px rgba(18, 30, 52, 0.04), 0 4px 12px -2px rgba(18, 30, 52, 0.02);
+  box-sizing: border-box;
+  text-align: center;
+  animation: sigSlideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.signup-logo {
+  margin: 0 auto 1.25rem auto;
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 24px;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+.signup-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.03em;
+}
+
+.signup-subtitle {
+  font-size: 13.5px;
+  color: #64748b;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: #0f172a;
+  outline: none;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.signup-form input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+.signup-form button {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.signup-form button:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.3);
+}
+
+.signup-footer {
+  margin-top: 1.5rem;
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.signup-footer span {
+  color: #3b82f6;
+  cursor: pointer;
+  font-weight: 700;
+  transition: color 0.15s;
+}
+
+.signup-footer span:hover {
+  color: #1d4ed8;
+}
+
+button {
+  pointer-events: auto !important;
+  position: relative;
+}
+
+.signup-card,
+.signup-form {
+  pointer-events: auto;
+}
+
+@keyframes sigSlideUp {
+  from {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
